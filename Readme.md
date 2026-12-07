@@ -257,7 +257,7 @@ Some ideas for extending NextChat:
 
 👨‍💻 Developer
 
-Durgesh Sharad Khonde
+Vijay Sharad Khonde
 
 💻 Full-Stack Development | MERN Stack | Problem Solving
 
